@@ -10,6 +10,17 @@ authors:
     orcid: "https://orcid.org/0000-0001-6289-2233"
 license: CC-BY-4.0
 repository-code: "https://github.com/gabrielguimaraessani/rank-57"
+doi: "10.5281/zenodo.25727710"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25727710"
+    description: "Version DOI for release v1.0.0 on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25727709"
+    description: "Concept DOI representing all versions on Zenodo"
+  - type: url
+    value: "https://zenodo.org/records/25727710"
+    description: "Zenodo record for release v1.0.0"
 keywords:
   - "Mordell-Weil group"
   - "Jacobian varieties"
@@ -29,4 +40,5 @@ preferred-citation:
   year: 2026
   version: "1.0.0"
   notes: "Mathematics preprint with computational supplements."
-  url: "https://github.com/gabrielguimaraessani/rank-57"
+  url: "https://doi.org/10.5281/zenodo.25727710"
+  doi: "10.5281/zenodo.25727710"

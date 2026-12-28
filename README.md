@@ -2,6 +2,10 @@
 
 **Gabriel Magalhães Nunes Guimarães** · [ORCID 0000-0001-6289-2233](https://orcid.org/0000-0001-6289-2233) · Preprint v1.0.0 · 28 December 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25727710.svg)](https://doi.org/10.5281/zenodo.25727710)
+
+This version (v1.0.0) is archived on Zenodo. Version DOI: [10.5281/zenodo.25727710](https://doi.org/10.5281/zenodo.25727710). Concept DOI (all versions): [10.5281/zenodo.25727709](https://doi.org/10.5281/zenodo.25727709). Zenodo record: https://zenodo.org/records/25727710
+
 Repository: [https://github.com/gabrielguimaraessani/rank-57](https://github.com/gabrielguimaraessani/rank-57) · License: [CC BY 4.0](LICENSE)
 
 Computer-assisted preprint. Independent mathematical review is pending.
