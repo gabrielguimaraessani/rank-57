@@ -1,0 +1,34 @@
+Integer check: 10 cubics, 208 quartics, binary rank 3.
+Prime and input: 100003 [66347, 46495, 50915, 68802, 87177, 56834, 93690, 47655, 71545]
+Full degree: 94 running residual gcd degree: 92
+Full degree: 94 running residual gcd degree: 68
+Full degree: 98 running residual gcd degree: 61
+Full degree: 96 running residual gcd degree: 58
+Full degree: 98 running residual gcd degree: 56
+Degree 56, irreducible at v=118, smooth point (83483,1).
+Discriminant multiplicity -> degree: {4: 2, 7: 2, 12: 2, 30: 2, 42: 2, 6: 4, 1: 750, 2: 1058}
+Odd support: 752 genus lower bound: 321
+degrees [(1, 1), (1, 1), (1, 1), (2, 1), (3, 1), (4, 1), (4, 1), (5, 1), (8, 1), (9, 1), (13, 1), (20, 1), (133, 1), (854, 1)]
+All 1058 double-discriminant roots are ordinary nodes in reduction.
+46 shape 1128 1164 rank 1128 adjoints 0
+47 shape 1176 1164 rank 1164 adjoints 12
+canonical generated 321 1485
+750 branch values, units checked.
+Kernel pair constructed
+du nonunits 0
+centres 77680 63421
+0 rank 321 first 6808
+1 rank 321 first 65979
+2 rank 321 first 81722
+3 rank 321 first 62093
+4 rank 321 first 27483
+5 rank 321 first 88250
+6 rank 321 first 40322
+7 rank 321 first 82292
+8 rank 321 first 45066
+All three projective symmetry checks passed
+rank of variation 6
+M0 rank 321
+cyclic 321
+commutation test 320
+PASS

@@ -1,0 +1,8 @@
+Prime 100003 test row [7412, 12004, 11124, 47324, 22162, 96465, 87782, 40388, 32975]
+012 centre (95498, 7588) degrees [3]
+123 centre (77125, 46724) degrees [4]
+234 centre (23689, 63906) degrees [7]
+135 centre (36810, 1171) degrees [1, 5]
+Prime 100003 test row [31190, 77678, 71333, 17094, 48490, 79157, 62135, 82014, 76133]
+136 centre (95063, 25827) degrees [3]
+PASS. Geometric marks, closed points, rational marks: 70 34 22

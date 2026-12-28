@@ -1,0 +1,274 @@
+Running rank/verify_units.py
+Columns [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (0, 2), (1, 3), (2, 4), (3, 5), (4, 6)]
+cut 1 [0, 0, 1, 2, 3, 4, 0, 0, 1, 2, 3]
+cut 2 [1, 0, 0, 1, 2, 3, 0, 0, 0, 1, 2]
+cut 3 [2, 1, 0, 0, 1, 2, 1, 0, 0, 0, 1]
+cut 4 [3, 2, 1, 0, 0, 1, 2, 1, 0, 0, 0]
+cut 5 [4, 3, 2, 1, 0, 0, 3, 2, 1, 0, 0]
+period 2 class 0 root 0 [0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0]
+period 2 class 1 root 0 [0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1]
+period 3 class 0 root 0 [0, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0]
+period 3 class 1 root 0 [0, 0, 1, 0, 0, 1, 1, 0, 0, 1, 0]
+period 3 class 2 root 0 [1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1]
+period 4 class 0 root 0 [0, 1, 1, 0, 0, 1, 0, 1, 0, 1, 0]
+period 4 class 1 root 0 [0, 0, 1, 1, 0, 0, 1, 0, 1, 0, 1]
+period 4 class 2 root 0 [1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 0]
+period 5 class 0 root 0 [0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 1]
+period 5 class 0 root 1 [0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 1]
+period 5 class 1 root 0 [0, 0, 1, 1, 1, 0, 1, 0, 1, 1, 0]
+period 5 class 1 root 1 [0, 0, 1, 1, 1, 0, 1, 0, 1, 1, 0]
+period 6 class 0 root 0 [0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 0]
+Pivot row indices [0, 1, 2, 3, 4, 5, 6, 8]
+Pivot column indices [0, 1, 2, 3, 4, 5, 6, 7]
+Rank 8
+Rational rows 16 rank 8
+PASS
+Running generate.py
+Rows ['ord2_0', 'ord2_1', 'ord3_0', 'lower']
+Columns [(0, 1), (1, 2), (0, 2), (1, 3)]
+Determinant -1
+Orbit generators retained ['cut1', 'cut2', 'cut3', 'cut4', 'cut5', 'ord3_1', 'ord3_2', 'ord4_0', 'ord4_1', 'ord4_2', 'ord5_0', 'ord5_1', 'ord6_0']
+Rows ['ord2_0', 'ord2_1', 'ord3_0', 'cut1', 'cut2', 'cut3', 'ord3_1', 'lower']
+Columns [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (0, 2), (1, 3)]
+Determinant 2
+Orbit generators retained ['cut4', 'cut5', 'ord3_2', 'ord4_0', 'ord4_1', 'ord4_2', 'ord5_0', 'ord5_1', 'ord6_0']
+PASS. Rank eight. Valid four-element extra omissions 364
+Running arith/verify_orbits.py
+Prime 100003 test row [7412, 12004, 11124, 47324, 22162, 96465, 87782, 40388, 32975]
+012 centre (95498, 7588) degrees [3]
+123 centre (77125, 46724) degrees [4]
+234 centre (23689, 63906) degrees [7]
+135 centre (36810, 1171) degrees [1, 5]
+Prime 100003 test row [31190, 77678, 71333, 17094, 48490, 79157, 62135, 82014, 76133]
+136 centre (95063, 25827) degrees [3]
+PASS. Geometric marks, closed points, rational marks: 70 34 22
+Running geometric.py
+The arithmetic 58 in the legacy refinement is an intermediate bound. The double quintic is counted once in splits.py.
+01 refinements [(1, 8, 9, 10, 25), (4, 6, 9, 12, 22), (1, 1, 1, 1, 22, 27), (1, 1, 1, 6, 21, 23), (1, 3, 3, 3, 19, 24), (1, 3, 4, 10, 13, 22), (2, 2, 6, 11, 12, 20), (1, 1, 3, 3, 4, 17, 24), (1, 2, 3, 4, 5, 12, 26), (1, 3, 5, 6, 11, 11, 16), (1, 1, 1, 2, 5, 8, 13, 22), (1, 1, 1, 3, 5, 8, 16, 18), (2, 2, 3, 5, 8, 10, 10, 13), (1, 1, 2, 2, 4, 8, 10, 10, 15), (1, 1, 2, 4, 4, 7, 7, 11, 16), (1, 1, 1, 1, 4, 4, 5, 6, 12, 18), (1, 1, 1, 1, 1, 3, 5, 6, 6, 10, 18), (1, 1, 1, 1, 2, 2, 3, 3, 3, 4, 10, 22)] upper 2 witness partition (26, 27)
+02 refinements [(52,), (1, 16, 35), (2, 4, 46), (2, 5, 45), (3, 9, 40), (8, 8, 36), (1, 3, 10, 38), (2, 3, 4, 43), (2, 4, 6, 40), (1, 2, 5, 15, 29), (1, 2, 10, 13, 26), (2, 4, 8, 9, 29), (1, 1, 7, 9, 15, 19), (1, 3, 4, 5, 13, 26), (2, 2, 4, 7, 18, 19), (1, 3, 3, 7, 10, 11, 17), (1, 1, 1, 1, 2, 2, 21, 23), (1, 2, 2, 4, 5, 9, 10, 19)] upper 1 witness partition (52,)
+03 refinements [(51,), (1, 50), (14, 37), (1, 3, 47), (1, 24, 26), (2, 4, 45), (1, 1, 1, 48), (2, 2, 9, 38), (3, 3, 5, 40), (3, 8, 13, 27), (1, 1, 4, 9, 36), (1, 3, 5, 18, 24), (1, 4, 5, 16, 25), (1, 2, 3, 3, 7, 35), (2, 2, 2, 5, 9, 31), (1, 2, 4, 5, 8, 12, 19), (2, 2, 2, 2, 4, 4, 6, 29), (1, 1, 1, 1, 2, 2, 5, 13, 25)] upper 1 witness partition (51,)
+04 refinements [(2, 53), (1, 15, 39), (1, 1, 6, 47), (1, 1, 17, 36), (1, 3, 16, 35), (1, 7, 13, 34), (2, 4, 7, 42), (1, 1, 2, 25, 26), (1, 1, 5, 23, 25), (1, 4, 7, 12, 31), (1, 8, 12, 16, 18), (1, 9, 10, 12, 23), (2, 3, 3, 21, 26), (3, 5, 6, 7, 34), (1, 1, 2, 3, 6, 42), (2, 3, 4, 5, 8, 33), (1, 1, 3, 4, 6, 10, 30), (1, 2, 2, 3, 6, 7, 34)] upper 1 witness partition (55,)
+05 refinements [(7, 47), (24, 30), (1, 8, 45), (3, 9, 42), (1, 3, 3, 47), (1, 3, 21, 29), (1, 4, 10, 39), (1, 5, 8, 40), (1, 1, 1, 5, 46), (1, 1, 6, 20, 26), (1, 1, 10, 20, 22), (1, 4, 6, 10, 33), (1, 1, 2, 12, 18, 20), (1, 1, 3, 6, 12, 31), (1, 1, 2, 3, 4, 21, 22), (1, 1, 2, 5, 8, 9, 28), (1, 1, 2, 6, 6, 11, 27), (1, 1, 3, 5, 10, 16, 18)] upper 1 witness partition (54,)
+06 refinements [(1, 52), (3, 50), (1, 4, 48), (2, 2, 15, 34), (2, 6, 9, 36), (1, 2, 3, 8, 39), (1, 2, 4, 6, 40), (1, 2, 9, 17, 24), (1, 3, 5, 11, 33), (2, 10, 10, 10, 21), (4, 4, 9, 13, 23), (1, 1, 2, 3, 10, 36), (1, 1, 3, 4, 11, 33), (1, 2, 3, 9, 10, 28), (1, 2, 5, 7, 10, 28), (2, 2, 2, 10, 17, 20), (1, 1, 1, 1, 5, 19, 25), (1, 1, 2, 6, 6, 12, 25)] upper 1 witness partition (53,)
+07 refinements [(2, 54), (1, 1, 7, 47), (1, 2, 25, 28), (2, 2, 8, 44), (2, 4, 11, 39), (5, 5, 14, 16, 16), (1, 1, 2, 7, 20, 25), (1, 1, 4, 8, 15, 27), (1, 3, 4, 9, 13, 26)] upper 1 witness partition (56,)
+12 refinements [(1, 4, 9, 12, 20), (2, 3, 10, 13, 18), (3, 5, 7, 13, 18), (3, 6, 9, 10, 18), (1, 2, 3, 5, 15, 20), (1, 3, 5, 8, 12, 17), (1, 1, 1, 2, 3, 16, 22), (1, 1, 2, 4, 5, 14, 19), (1, 2, 2, 2, 3, 14, 22), (1, 2, 3, 3, 5, 13, 19), (1, 3, 5, 7, 8, 9, 13), (3, 5, 6, 6, 7, 7, 12), (1, 1, 2, 2, 5, 9, 12, 14), (1, 1, 2, 4, 5, 8, 10, 15), (1, 1, 1, 1, 2, 2, 3, 15, 20), (1, 1, 2, 2, 2, 4, 5, 14, 15), (1, 1, 1, 1, 1, 2, 6, 7, 10, 16), (1, 1, 1, 1, 2, 2, 2, 5, 5, 11, 15)] upper 2 witness partition (21, 25)
+13 refinements [(2, 12, 25), (1, 1, 1, 2, 34), (1, 1, 1, 12, 24), (1, 1, 2, 6, 29), (1, 1, 5, 13, 19), (2, 2, 2, 2, 31), (1, 1, 1, 1, 6, 29), (1, 1, 1, 3, 10, 23), (1, 1, 2, 2, 5, 28), (2, 2, 5, 7, 11, 12), (2, 4, 4, 4, 11, 14), (2, 4, 5, 5, 10, 13), (2, 5, 7, 7, 9, 9), (1, 1, 2, 2, 6, 9, 18), (1, 1, 2, 2, 9, 10, 14), (1, 1, 1, 2, 6, 7, 10, 11), (1, 1, 1, 5, 5, 6, 6, 14), (1, 1, 1, 1, 2, 2, 4, 10, 17)] upper 2 witness partition (2, 37)
+14 refinements [(1, 1, 42), (1, 1, 8, 34), (1, 1, 20, 22), (1, 2, 18, 23), (1, 7, 8, 28), (1, 11, 12, 20), (1, 1, 3, 6, 33), (1, 5, 7, 11, 20), (1, 1, 1, 1, 6, 34), (1, 1, 1, 2, 10, 29), (1, 1, 8, 10, 10, 14), (1, 2, 4, 5, 11, 21), (1, 2, 5, 6, 8, 22), (1, 2, 7, 8, 8, 18), (1, 3, 6, 6, 11, 17), (1, 1, 1, 1, 3, 5, 32), (1, 1, 2, 5, 5, 12, 18), (1, 1, 1, 4, 5, 6, 10, 16)] upper 1 witness partition (44,)
+15 refinements [(1, 7, 17, 24), (1, 1, 1, 7, 39), (1, 1, 2, 4, 41), (1, 1, 1, 3, 3, 40), (1, 1, 1, 3, 6, 37), (1, 1, 2, 4, 14, 27), (1, 1, 3, 4, 14, 26), (1, 1, 1, 1, 5, 6, 34), (1, 1, 2, 2, 6, 11, 26), (1, 1, 2, 3, 4, 8, 30), (1, 1, 2, 3, 5, 14, 23), (1, 1, 1, 1, 1, 2, 5, 37), (1, 1, 1, 1, 2, 3, 5, 35), (1, 1, 1, 6, 6, 9, 10, 15), (1, 1, 2, 3, 3, 3, 3, 5, 28), (1, 1, 2, 3, 4, 5, 5, 11, 17), (1, 1, 1, 1, 1, 2, 2, 3, 10, 27), (1, 1, 1, 1, 2, 2, 4, 4, 9, 10, 14)] upper 2 witness partition (8, 41)
+16 refinements [(1, 2, 12, 35), (2, 6, 14, 28), (1, 2, 4, 8, 35), (2, 6, 6, 8, 28), (1, 2, 2, 4, 6, 35), (2, 2, 2, 4, 8, 10, 22), (1, 1, 1, 1, 3, 4, 10, 29), (2, 2, 2, 8, 8, 9, 9, 10), (1, 1, 1, 1, 4, 6, 8, 11, 17)] upper 2 witness partition (14, 36)
+17 refinements [(1, 52), (3, 50), (1, 4, 48), (2, 2, 15, 34), (2, 6, 9, 36), (1, 2, 3, 8, 39), (1, 2, 4, 6, 40), (1, 2, 9, 17, 24), (1, 3, 5, 11, 33), (2, 10, 10, 10, 21), (4, 4, 9, 13, 23), (1, 1, 2, 3, 10, 36), (1, 1, 3, 4, 11, 33), (1, 2, 3, 9, 10, 28), (1, 2, 5, 7, 10, 28), (2, 2, 2, 10, 17, 20), (1, 1, 1, 1, 5, 19, 25), (1, 1, 2, 6, 6, 12, 25)] upper 1 witness partition (53,)
+23 refinements [(2, 5, 14, 22), (2, 6, 8, 27), (1, 1, 2, 14, 25), (1, 1, 5, 11, 25), (1, 1, 1, 1, 14, 25), (1, 2, 3, 6, 12, 19), (3, 3, 3, 9, 12, 13), (1, 1, 1, 1, 2, 14, 23), (1, 1, 1, 3, 3, 15, 19), (1, 1, 1, 4, 6, 8, 22), (2, 3, 3, 6, 7, 9, 13), (2, 3, 4, 5, 7, 7, 15), (1, 1, 1, 2, 5, 6, 8, 19), (1, 1, 2, 2, 2, 9, 11, 15), (1, 1, 1, 1, 1, 2, 3, 10, 23), (1, 2, 3, 4, 5, 5, 6, 8, 9), (1, 1, 1, 1, 1, 2, 2, 2, 3, 9, 20), (1, 1, 1, 2, 2, 2, 4, 5, 6, 7, 12)] upper 2 witness partition (16, 27)
+24 refinements [(1, 36), (2, 7, 28), (3, 5, 29), (4, 16, 17), (1, 2, 3, 31), (1, 2, 12, 22), (1, 3, 9, 24), (1, 3, 10, 23), (1, 4, 6, 26), (4, 6, 12, 15), (2, 2, 4, 14, 15), (1, 1, 1, 3, 5, 26), (1, 1, 1, 4, 7, 23), (1, 1, 1, 9, 9, 16), (1, 2, 3, 9, 11, 11), (1, 3, 4, 5, 6, 18)] upper 1 witness partition (37,)
+25 refinements [(2, 2, 2, 2, 5, 5, 36), (2, 2, 3, 3, 5, 5, 34), (1, 1, 3, 3, 5, 5, 8, 28), (1, 1, 1, 1, 3, 4, 4, 8, 31), (1, 3, 3, 5, 5, 5, 6, 9, 17), (1, 1, 1, 2, 2, 2, 3, 3, 4, 6, 29), (1, 1, 2, 2, 2, 2, 2, 3, 3, 5, 31), (1, 1, 1, 1, 1, 2, 4, 5, 5, 5, 12, 16), (1, 1, 1, 1, 1, 2, 3, 3, 3, 3, 3, 5, 6, 10, 11)] upper 4 witness partition (5, 5, 8, 36)
+26 refinements [(1, 7, 17, 24), (1, 1, 1, 7, 39), (1, 1, 2, 4, 41), (1, 1, 1, 3, 3, 40), (1, 1, 1, 3, 6, 37), (1, 1, 2, 4, 14, 27), (1, 1, 3, 4, 14, 26), (1, 1, 1, 1, 5, 6, 34), (1, 1, 2, 2, 6, 11, 26), (1, 1, 2, 3, 4, 8, 30), (1, 1, 2, 3, 5, 14, 23), (1, 1, 1, 1, 1, 2, 5, 37), (1, 1, 1, 1, 2, 3, 5, 35), (1, 1, 1, 6, 6, 9, 10, 15), (1, 1, 2, 3, 3, 3, 3, 5, 28), (1, 1, 2, 3, 4, 5, 5, 11, 17), (1, 1, 1, 1, 1, 2, 2, 3, 10, 27), (1, 1, 1, 1, 2, 2, 4, 4, 9, 10, 14)] upper 2 witness partition (8, 41)
+27 refinements [(7, 47), (24, 30), (1, 8, 45), (3, 9, 42), (1, 3, 3, 47), (1, 3, 21, 29), (1, 4, 10, 39), (1, 5, 8, 40), (1, 1, 1, 5, 46), (1, 1, 6, 20, 26), (1, 1, 10, 20, 22), (1, 4, 6, 10, 33), (1, 1, 2, 12, 18, 20), (1, 1, 3, 6, 12, 31), (1, 1, 2, 3, 4, 21, 22), (1, 1, 2, 5, 8, 9, 28), (1, 1, 2, 6, 6, 11, 27), (1, 1, 3, 5, 10, 16, 18)] upper 1 witness partition (54,)
+34 refinements [(1, 12, 27), (1, 4, 7, 28), (1, 2, 4, 7, 9, 17), (1, 1, 1, 4, 5, 9, 19), (1, 1, 1, 2, 2, 8, 9, 16), (1, 1, 1, 2, 5, 6, 6, 7, 11), (1, 1, 1, 1, 1, 3, 6, 6, 9, 11), (1, 1, 1, 2, 2, 3, 4, 7, 7, 12), (1, 1, 1, 3, 3, 4, 5, 5, 6, 11)] upper 2 witness partition (12, 28)
+35 refinements [(1, 36), (2, 7, 28), (3, 5, 29), (4, 16, 17), (1, 2, 3, 31), (1, 2, 12, 22), (1, 3, 9, 24), (1, 3, 10, 23), (1, 4, 6, 26), (4, 6, 12, 15), (2, 2, 4, 14, 15), (1, 1, 1, 3, 5, 26), (1, 1, 1, 4, 7, 23), (1, 1, 1, 9, 9, 16), (1, 2, 3, 9, 11, 11), (1, 3, 4, 5, 6, 18)] upper 1 witness partition (37,)
+36 refinements [(1, 1, 42), (1, 1, 8, 34), (1, 1, 20, 22), (1, 2, 18, 23), (1, 7, 8, 28), (1, 11, 12, 20), (1, 1, 3, 6, 33), (1, 5, 7, 11, 20), (1, 1, 1, 1, 6, 34), (1, 1, 1, 2, 10, 29), (1, 1, 8, 10, 10, 14), (1, 2, 4, 5, 11, 21), (1, 2, 5, 6, 8, 22), (1, 2, 7, 8, 8, 18), (1, 3, 6, 6, 11, 17), (1, 1, 1, 1, 3, 5, 32), (1, 1, 2, 5, 5, 12, 18), (1, 1, 1, 4, 5, 6, 10, 16)] upper 1 witness partition (44,)
+37 refinements [(2, 53), (1, 15, 39), (1, 1, 6, 47), (1, 1, 17, 36), (1, 3, 16, 35), (1, 7, 13, 34), (2, 4, 7, 42), (1, 1, 2, 25, 26), (1, 1, 5, 23, 25), (1, 4, 7, 12, 31), (1, 8, 12, 16, 18), (1, 9, 10, 12, 23), (2, 3, 3, 21, 26), (3, 5, 6, 7, 34), (1, 1, 2, 3, 6, 42), (2, 3, 4, 5, 8, 33), (1, 1, 3, 4, 6, 10, 30), (1, 2, 2, 3, 6, 7, 34)] upper 1 witness partition (55,)
+45 refinements [(2, 5, 14, 22), (2, 6, 8, 27), (1, 1, 2, 14, 25), (1, 1, 5, 11, 25), (1, 1, 1, 1, 14, 25), (1, 2, 3, 6, 12, 19), (3, 3, 3, 9, 12, 13), (1, 1, 1, 1, 2, 14, 23), (1, 1, 1, 3, 3, 15, 19), (1, 1, 1, 4, 6, 8, 22), (2, 3, 3, 6, 7, 9, 13), (2, 3, 4, 5, 7, 7, 15), (1, 1, 1, 2, 5, 6, 8, 19), (1, 1, 2, 2, 2, 9, 11, 15), (1, 1, 1, 1, 1, 2, 3, 10, 23), (1, 2, 3, 4, 5, 5, 6, 8, 9), (1, 1, 1, 1, 1, 2, 2, 2, 3, 9, 20), (1, 1, 1, 2, 2, 2, 4, 5, 6, 7, 12)] upper 2 witness partition (16, 27)
+46 refinements [(2, 12, 25), (1, 1, 1, 2, 34), (1, 1, 1, 12, 24), (1, 1, 2, 6, 29), (1, 1, 5, 13, 19), (2, 2, 2, 2, 31), (1, 1, 1, 1, 6, 29), (1, 1, 1, 3, 10, 23), (1, 1, 2, 2, 5, 28), (2, 2, 5, 7, 11, 12), (2, 4, 4, 4, 11, 14), (2, 4, 5, 5, 10, 13), (2, 5, 7, 7, 9, 9), (1, 1, 2, 2, 6, 9, 18), (1, 1, 2, 2, 9, 10, 14), (1, 1, 1, 2, 6, 7, 10, 11), (1, 1, 1, 5, 5, 6, 6, 14), (1, 1, 1, 1, 2, 2, 4, 10, 17)] upper 2 witness partition (2, 37)
+47 refinements [(51,), (1, 50), (14, 37), (1, 3, 47), (1, 24, 26), (2, 4, 45), (1, 1, 1, 48), (2, 2, 9, 38), (3, 3, 5, 40), (3, 8, 13, 27), (1, 1, 4, 9, 36), (1, 3, 5, 18, 24), (1, 4, 5, 16, 25), (1, 2, 3, 3, 7, 35), (2, 2, 2, 5, 9, 31), (1, 2, 4, 5, 8, 12, 19), (2, 2, 2, 2, 4, 4, 6, 29), (1, 1, 1, 1, 2, 2, 5, 13, 25)] upper 1 witness partition (51,)
+56 refinements [(1, 4, 9, 12, 20), (2, 3, 10, 13, 18), (3, 5, 7, 13, 18), (3, 6, 9, 10, 18), (1, 2, 3, 5, 15, 20), (1, 3, 5, 8, 12, 17), (1, 1, 1, 2, 3, 16, 22), (1, 1, 2, 4, 5, 14, 19), (1, 2, 2, 2, 3, 14, 22), (1, 2, 3, 3, 5, 13, 19), (1, 3, 5, 7, 8, 9, 13), (3, 5, 6, 6, 7, 7, 12), (1, 1, 2, 2, 5, 9, 12, 14), (1, 1, 2, 4, 5, 8, 10, 15), (1, 1, 1, 1, 2, 2, 3, 15, 20), (1, 1, 2, 2, 2, 4, 5, 14, 15), (1, 1, 1, 1, 1, 2, 6, 7, 10, 16), (1, 1, 1, 1, 2, 2, 2, 5, 5, 11, 15)] upper 2 witness partition (21, 25)
+57 refinements [(52,), (1, 16, 35), (2, 4, 46), (2, 5, 45), (3, 9, 40), (8, 8, 36), (1, 3, 10, 38), (2, 3, 4, 43), (2, 4, 6, 40), (1, 2, 5, 15, 29), (1, 2, 10, 13, 26), (2, 4, 8, 9, 29), (1, 1, 7, 9, 15, 19), (1, 3, 4, 5, 13, 26), (2, 2, 4, 7, 18, 19), (1, 3, 3, 7, 10, 11, 17), (1, 1, 1, 1, 2, 2, 21, 23), (1, 2, 2, 4, 5, 9, 10, 19)] upper 1 witness partition (52,)
+67 refinements [(1, 8, 9, 10, 25), (4, 6, 9, 12, 22), (1, 1, 1, 1, 22, 27), (1, 1, 1, 6, 21, 23), (1, 3, 3, 3, 19, 24), (1, 3, 4, 10, 13, 22), (2, 2, 6, 11, 12, 20), (1, 1, 3, 3, 4, 17, 24), (1, 2, 3, 4, 5, 12, 26), (1, 3, 5, 6, 11, 11, 16), (1, 1, 1, 2, 5, 8, 13, 22), (1, 1, 1, 3, 5, 8, 16, 18), (2, 2, 3, 5, 8, 10, 10, 13), (1, 1, 2, 2, 4, 8, 10, 10, 15), (1, 1, 2, 4, 4, 7, 7, 11, 16), (1, 1, 1, 1, 4, 4, 5, 6, 12, 18), (1, 1, 1, 1, 1, 3, 5, 6, 6, 10, 18), (1, 1, 1, 1, 2, 2, 3, 3, 3, 4, 10, 22)] upper 2 witness partition (26, 27)
+Sum over 28 residual restrictions 43
+Labelled centres upper bound 34 combined 77
+Line 01
+Arithmetic candidates before using the new divisors [(25, 28), (26, 27), (53,)]
+degree 25 possible nontrivial blocks {}
+degree 28 possible nontrivial blocks {}
+Line 02
+Arithmetic candidates before using the new divisors [(52,)]
+degree 52 possible nontrivial blocks {}
+Line 03
+Arithmetic candidates before using the new divisors [(51,)]
+degree 51 possible nontrivial blocks {}
+Line 04
+Arithmetic candidates before using the new divisors [(55,)]
+degree 55 possible nontrivial blocks {}
+Line 05
+Arithmetic candidates before using the new divisors [(54,)]
+degree 54 possible nontrivial blocks {}
+Line 06
+Arithmetic candidates before using the new divisors [(53,)]
+degree 53 possible nontrivial blocks {}
+Line 07
+Arithmetic candidates before using the new divisors [(56,)]
+degree 56 possible nontrivial blocks {}
+Line 12
+Arithmetic candidates before using the new divisors [(16, 30), (21, 25), (46,)]
+degree 25 possible nontrivial blocks {}
+degree 21 possible nontrivial blocks {}
+Line 13
+Arithmetic candidates before using the new divisors [(2, 37), (39,)]
+degree 2 possible nontrivial blocks {}
+degree 37 possible nontrivial blocks {}
+Line 14
+Arithmetic candidates before using the new divisors [(1, 43), (44,)]
+degree 44 possible nontrivial blocks {}
+degree 43 possible nontrivial blocks {}
+Line 15
+Arithmetic candidates before using the new divisors [(1, 7, 41), (1, 48), (7, 42), (8, 41), (49,)]
+degree 7 possible nontrivial blocks {}
+degree 42 possible nontrivial blocks {}
+degree 7 possible nontrivial blocks {}
+degree 41 possible nontrivial blocks {}
+Line 16
+Arithmetic candidates before using the new divisors [(2, 48), (14, 36), (50,)]
+degree 14 possible nontrivial blocks {7: {(2,)}}
+degree 36 possible nontrivial blocks {}
+Line 23
+Arithmetic candidates before using the new divisors [(16, 27), (43,)]
+degree 16 possible nontrivial blocks {}
+degree 27 possible nontrivial blocks {}
+Line 24
+Arithmetic candidates before using the new divisors [(37,)]
+degree 37 possible nontrivial blocks {}
+Line 25
+degree 5 possible nontrivial blocks {}
+degree 4 possible nontrivial blocks {}
+degree 40 possible nontrivial blocks {}
+Line 34
+Arithmetic candidates before using the new divisors [(1, 39), (12, 28), (40,)]
+degree 12 possible nontrivial blocks {}
+degree 28 possible nontrivial blocks {}
+PASS. Only the two equal blocks of seven on line 16 survive.
+Running check_constants.py
+Reference row [66347, 46495, 50915, 68802, 87177, 56834, 93690, 47655, 71545]
+012 centre (98170, 65240) degrees [1, 1, 1] test orbit [1, 1, 1]
+123 centre (95070, 33112) degrees [1, 3] test orbit [1, 3]
+234 centre (92898, 58738) degrees [1, 1, 5] test orbit [1, 1, 5]
+135 centre (81725, 42448) degrees [1, 1, 2, 2] test orbit [1, 2, 2]
+First additional row [7412, 12004, 11124, 47324, 22162, 96465, 87782, 40388, 32975]
+136 centre (63076, 41960) degrees [1, 1, 1] test orbit [1, 1, 1]
+PASS. Each indicated arithmetic orbit has a simple fixed-root specialization.
+Running splits.py
+Septic primitive as a linear polynomial in D.
+Auxiliary row [52702, 91532, 46336, 14534, 58754, 49397, 31064, 39851, 44482] septic (7,)
+row [66347, 46495, 50915, 68802, 87177, 56834, 93690, 47655, 71545] profiles [(2, 3), (2, 2), (1, 1, 2, 5, 31), (1, 2, 4), (1, 1, 1, 2, 4, 9, 10, 14), (1, 1, 1, 2, 2), (1, 1, 3, 10, 27)]
+row [53717, 28970, 68160, 74302, 95960, 1975, 78434, 16705, 16421] profiles [(5,), (2, 2), (3, 3, 34), (1, 6), (1, 2, 2, 11, 26), (1, 6), (1, 1, 6, 9, 10, 15)]
+row [89, 87605, 75458, 18984, 18451, 2128, 4839, 50347, 90435] profiles [(1, 4), (1, 3), (1, 8, 31), (1, 2, 4), (1, 41), (1, 1, 5), (1, 1, 6, 34)]
+Coarsenings for J, R, residual 25, septic, residual 15 [[(5,)], [(4,)], [(40,)], [(7,)], [(1, 41), (42,)]]
+PASS. The degree-five contact on 25 counts once. Upper bound m = 76.
+Running certificate.py
+Integer check: 10 cubics, 208 quartics, binary rank 3.
+Prime and input: 100003 [66347, 46495, 50915, 68802, 87177, 56834, 93690, 47655, 71545]
+Full degree: 94 running residual gcd degree: 92
+Full degree: 94 running residual gcd degree: 68
+Full degree: 98 running residual gcd degree: 61
+Full degree: 96 running residual gcd degree: 58
+Full degree: 98 running residual gcd degree: 56
+Degree 56, irreducible at v=118, smooth point (83483,1).
+Discriminant multiplicity -> degree: {4: 2, 7: 2, 12: 2, 30: 2, 42: 2, 6: 4, 1: 750, 2: 1058}
+Odd support: 752 genus lower bound: 321
+degrees [(1, 1), (1, 1), (1, 1), (2, 1), (3, 1), (4, 1), (4, 1), (5, 1), (8, 1), (9, 1), (13, 1), (20, 1), (133, 1), (854, 1)]
+All 1058 double-discriminant roots are ordinary nodes in reduction.
+46 shape 1128 1164 rank 1128 adjoints 0
+47 shape 1176 1164 rank 1164 adjoints 12
+012 multiplicity 3 tangent factors [(1, 1), (1, 1), (1, 1)]
+567 multiplicity 3 tangent factors [(1, 1), (1, 1), (1, 1)]
+123 multiplicity 4 tangent factors [(1, 1), (3, 1)]
+456 multiplicity 4 tangent factors [(4, 1)]
+234 multiplicity 7 tangent factors [(1, 1), (1, 1), (5, 1)]
+345 multiplicity 7 tangent factors [(1, 1), (1, 1), (2, 1), (3, 1)]
+135 multiplicity 6 tangent factors [(1, 1), (1, 1), (2, 1), (2, 1)]
+246 multiplicity 6 tangent factors [(1, 1), (1, 1), (4, 1)]
+136 multiplicity 3 tangent factors [(3, 1)]
+146 multiplicity 3 tangent factors [(3, 1)]
+147 multiplicity 3 tangent factors [(1, 1), (1, 2)]
+036 multiplicity 3 tangent factors [(1, 1), (1, 2)]
+035 multiplicity 2 tangent factors [(1, 2)]
+247 multiplicity 2 tangent factors [(1, 2)]
+124 multiplicity 2 tangent factors [(1, 1), (1, 1)]
+356 multiplicity 2 tangent factors [(1, 1), (1, 1)]
+024 multiplicity 1 tangent factors [(1, 1)]
+357 multiplicity 1 tangent factors [(1, 1)]
+235 multiplicity 1 tangent factors [(1, 1)]
+245 multiplicity 1 tangent factors [(1, 1)]
+236 multiplicity 1 tangent factors [(1, 1)]
+145 multiplicity 1 tangent factors [(1, 1)]
+134 multiplicity 1 tangent factors [(1, 1)]
+346 multiplicity 1 tangent factors [(1, 1)]
+12 36 multiplicity 1 tangent factors [(1, 1)]
+13 46 multiplicity 1 tangent factors [(1, 1)]
+14 36 multiplicity 1 tangent factors [(1, 1)]
+14 56 multiplicity 1 tangent factors [(1, 1)]
+centre column count 72 2
+degrees [(1, 1), (1, 1), (1, 1), (2, 1), (3, 1), (4, 1), (4, 1), (5, 1), (8, 1), (9, 1), (13, 1), (20, 1), (133, 1), (854, 1)]
+All 1058 double-discriminant roots are ordinary nodes in reduction.
+750 branch values, units checked.
+Kernel pair constructed
+du nonunits 0
+directions 3 rank 841
+directions 5 rank 856
+directions 9 rank 859
+cut1 smooth orbit sum, degree 7
+cut2 smooth orbit sum, degree 12
+cut3 smooth orbit sum, degree 16
+cut4 smooth orbit sum, degree 12
+cut5 smooth orbit sum, degree 7
+ord3_1 smooth orbit sum, degree 9
+ord3_2 smooth orbit sum, degree 9
+ord4_0 smooth orbit sum, degree 8
+ord4_1 smooth orbit sum, degree 11
+ord4_2 smooth orbit sum, degree 8
+ord6_0 smooth orbit sum, degree 7
+pole 0 deg 25 complement 28
+pole 1 deg 25 complement 21
+pole 2 deg 16 complement 27
+pole 3 deg 12 complement 28
+pole 4 deg 16 complement 27
+pole 5 deg 25 complement 21
+pole 6 deg 25 complement 28
+13_13 2
+46_13 2
+15_15 7
+26_15 7
+25_J 5
+25_R 4
+Period five, reverse False degree 14
+Period five, reverse True degree 14
+Basis test 2889 845 845
+Basis test 2889 879 879
+Norm agrees with the period-five system. Reverse False degree 14
+Norm agrees with the period-five system. Reverse True degree 14
+Constant-field test 2889 880 880
+Alternative basis with ramification sum: 845/845.
+PASS. Both bases give 34 + 23 rational classes under the geometric and lifting hypotheses.
+Running rank/period/vari.py
+Integer check: 10 cubics, 208 quartics, binary rank 3.
+Prime and input: 100003 [66347, 46495, 50915, 68802, 87177, 56834, 93690, 47655, 71545]
+Full degree: 94 running residual gcd degree: 92
+Full degree: 94 running residual gcd degree: 68
+Full degree: 98 running residual gcd degree: 61
+Full degree: 96 running residual gcd degree: 58
+Full degree: 98 running residual gcd degree: 56
+Degree 56, irreducible at v=118, smooth point (83483,1).
+Discriminant multiplicity -> degree: {4: 2, 7: 2, 12: 2, 30: 2, 42: 2, 6: 4, 1: 750, 2: 1058}
+Odd support: 752 genus lower bound: 321
+degrees [(1, 1), (1, 1), (1, 1), (2, 1), (3, 1), (4, 1), (4, 1), (5, 1), (8, 1), (9, 1), (13, 1), (20, 1), (133, 1), (854, 1)]
+All 1058 double-discriminant roots are ordinary nodes in reduction.
+46 shape 1128 1164 rank 1128 adjoints 0
+47 shape 1176 1164 rank 1164 adjoints 12
+canonical generated 321 1485
+750 branch values, units checked.
+Kernel pair constructed
+du nonunits 0
+centres 77680 63421
+0 rank 321 first 6808
+1 rank 321 first 65979
+2 rank 321 first 81722
+3 rank 321 first 62093
+4 rank 321 first 27483
+5 rank 321 first 88250
+6 rank 321 first 40322
+7 rank 321 first 82292
+8 rank 321 first 45066
+All three projective symmetry checks passed
+rank of variation 6
+M0 rank 321
+cyclic 321
+commutation test 320
+PASS
+PASS. 8 programs completed.
